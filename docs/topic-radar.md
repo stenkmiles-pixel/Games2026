@@ -1,6 +1,6 @@
 # Topic Radar
 
-_Auto-generated 2026-11-23T18:48:34.599Z. Signals + AI suggestions to help pick what to write next._
+_Auto-generated 2026-11-30T19:46:42.829Z. Signals + AI suggestions to help pick what to write next._
 _Review, fact-check, and never auto-publish — this is an assistant, not an autopilot._
 
 ## Part B — AI topic suggestions
@@ -23,39 +23,39 @@ HTTP 404 (model "gemini-2.0-flash"): {
 
 ### Steam · newest cozy releases
 
-- [The Final Days of Olin Earl](https://store.steampowered.com/app/4645270/The_Final_Days_of_Olin_Earl/)
-- [Cornerwitch](https://store.steampowered.com/app/4443690/Cornerwitch/)
-- [Armorer: Tidy Up the Armory Before Dawn](https://store.steampowered.com/app/5179660/Armorer_Tidy_Up_the_Armory_Before_Dawn/)
-- [Goblin Island](https://store.steampowered.com/app/5026590/Goblin_Island/)
-- [Hit The Beer](https://store.steampowered.com/app/5173000/Hit_The_Beer/)
-- [Climb, Cube, Climb!](https://store.steampowered.com/app/4999870/Climb_Cube_Climb/)
-- [Christmas Market: Tidy Up Together](https://store.steampowered.com/app/5556800/Christmas_Market_Tidy_Up_Together/)
-- [Internet Cafe 98](https://store.steampowered.com/app/4224490/Internet_Cafe_98/)
-- [Follyvale](https://store.steampowered.com/app/5473930/Follyvale/)
-- [Jaden Industries: Cozy Automation Puzzler](https://store.steampowered.com/app/3656500/Jaden_Industries_Cozy_Automation_Puzzler/)
-- [TreeShapers: Cozy Botany Sim](https://store.steampowered.com/app/5200000/TreeShapers_Cozy_Botany_Sim/)
-- [Shrimp Fright](https://store.steampowered.com/app/5515890/Shrimp_Fright/)
-- [Totally Not Gaming](https://store.steampowered.com/app/5494340/Totally_Not_Gaming/)
-- [Kingdomsweeper](https://store.steampowered.com/app/5555400/Kingdomsweeper/)
-- [Starmoor](https://store.steampowered.com/app/5265830/Starmoor/)
+- [Cast & Found](https://store.steampowered.com/app/5506290/Cast_Found/)
+- [Too. Many. Socks.](https://store.steampowered.com/app/5387110/Too_Many_Socks/)
+- [Pastry Pile Up](https://store.steampowered.com/app/4561890/Pastry_Pile_Up/)
+- [Fishy Tidy Up](https://store.steampowered.com/app/5603800/Fishy_Tidy_Up/)
+- [Barn Rush](https://store.steampowered.com/app/5158740/Barn_Rush/)
+- [Tattie Bogle](https://store.steampowered.com/app/2015050/Tattie_Bogle/)
+- [Space Nanny](https://store.steampowered.com/app/5464540/Space_Nanny/)
+- [Sort Till You Sleep](https://store.steampowered.com/app/5428720/Sort_Till_You_Sleep/)
+- [Dual Bunnies](https://store.steampowered.com/app/5028310/Dual_Bunnies/)
+- [Stray Cloud: An Overcast Story](https://store.steampowered.com/app/5477140/Stray_Cloud_An_Overcast_Story/)
+- [Cook & Sail](https://store.steampowered.com/app/5336790/Cook_Sail/)
+- [Worm Capitalist](https://store.steampowered.com/app/5073430/Worm_Capitalist/)
+- [Whitopia](https://store.steampowered.com/app/4806670/Whitopia/)
+- [HypnoFish Inc.](https://store.steampowered.com/app/4836500/HypnoFish_Inc/)
+- [Yagodki](https://store.steampowered.com/app/4839350/Yagodki/)
 
 ### Steam · top-selling cozy games
 
 - [Dressmaker](https://store.steampowered.com/app/4019220/Dressmaker/)
+- [SHRED A BILLION](https://store.steampowered.com/app/5472080/SHRED_A_BILLION/)
 - [Grounded 2](https://store.steampowered.com/app/2661300/Grounded_2/)
+- [Reshine](https://store.steampowered.com/app/4253570/Reshine/)
+- [Hello Kitty Island Adventure](https://store.steampowered.com/app/2495100/Hello_Kitty_Island_Adventure/)
+- [Orion Blue](https://store.steampowered.com/app/4264000/Orion_Blue/)
+- [Heartopia](https://store.steampowered.com/app/4025700/Heartopia/)
+- [Ski-E-O! Ski Resort Tycoon](https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/)
+- [Brick by Brick: Tidy Up the Small Town!](https://store.steampowered.com/app/5228920/Brick_by_Brick_Tidy_Up_the_Small_Town/)
+- [Palia](https://store.steampowered.com/app/2707930/Palia/)
 - [Can 'Em All](https://store.steampowered.com/app/5133900/Can_Em_All/)
 - [GIRLS' FRONTLINE 2: EXILIUM](https://store.steampowered.com/app/3347400/GIRLS_FRONTLINE_2_EXILIUM/)
-- [Heartopia](https://store.steampowered.com/app/4025700/Heartopia/)
-- [Oxygen Not Included](https://store.steampowered.com/app/457140/Oxygen_Not_Included/)
+- [Our Life: Now & Forever](https://store.steampowered.com/app/1622130/Our_Life_Now_Forever/)
 - [Dice Hoarder](https://store.steampowered.com/app/3687090/Dice_Hoarder/)
-- [Ski-E-O! Ski Resort Tycoon](https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/)
-- [Lightyear Frontier](https://store.steampowered.com/app/1677110/Lightyear_Frontier/)
-- [Infinity Nikki](https://store.steampowered.com/app/3164330/Infinity_Nikki/)
-- [NTE: Neverness to Everness](https://store.steampowered.com/app/4508340/NTE_Neverness_to_Everness/)
-- [Brick by Brick: Tidy Up the Small Town!](https://store.steampowered.com/app/5228920/Brick_by_Brick_Tidy_Up_the_Small_Town/)
-- [Loftia](https://store.steampowered.com/app/2320980/Loftia/)
 - [ReStory: Chill Electronics Repairs](https://store.steampowered.com/app/3812600/ReStory_Chill_Electronics_Repairs/)
-- [Cat Mail Co.](https://store.steampowered.com/app/4380490/Cat_Mail_Co/)
 
 ### Hacker News buzz
 
