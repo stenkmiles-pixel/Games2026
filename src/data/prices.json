@@ -1,6 +1,6 @@
 {
   "Coral Island": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "Microsoft Store",
       "price": 17.99,
@@ -29,7 +29,7 @@
     ]
   },
   "Disney Dreamlight Valley": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "Epic Game Store",
       "price": 23.99,
@@ -70,7 +70,7 @@
     ]
   },
   "Wylde Flowers": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "Microsoft Store",
       "price": 24.99,
@@ -93,14 +93,20 @@
     ]
   },
   "My Time at Sandrock": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
-      "shop": "GreenManGaming",
-      "price": 12,
+      "shop": "Steam",
+      "price": 11.99,
       "cut": 70,
-      "url": "https://itad.link/018d9386-9f5c-7115-9311-5b61eb534ee8/?app=iwfroo"
+      "url": "https://itad.link/018d9386-9f5c-7115-9311-5b61dffe9665/?app=iwfroo"
     },
     "offers": [
+      {
+        "shop": "Steam",
+        "price": 11.99,
+        "cut": 70,
+        "url": "https://itad.link/018d9386-9f5c-7115-9311-5b61dffe9665/?app=iwfroo"
+      },
       {
         "shop": "GreenManGaming",
         "price": 12,
@@ -120,12 +126,6 @@
         "url": "https://itad.link/018d959d-e034-715a-b9c8-787827af7167/?app=iwfroo"
       },
       {
-        "shop": "Steam",
-        "price": 39.99,
-        "cut": 0,
-        "url": "https://itad.link/018d9386-9f5c-7115-9311-5b61dffe9665/?app=iwfroo"
-      },
-      {
         "shop": "Humble Store",
         "price": 39.99,
         "cut": 0,
@@ -140,7 +140,7 @@
     ]
   },
   "Fields of Mistria": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "Steam",
       "price": 13.99,
@@ -157,7 +157,7 @@
     ]
   },
   "Spiritfarer": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "GreenManGaming",
       "price": 4.5,
@@ -204,7 +204,7 @@
     ]
   },
   "Hello Kitty Island Adventure": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "Steam",
       "price": 19.99,
@@ -221,7 +221,7 @@
     ]
   },
   "Tiny Glade": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "Steam",
       "price": 14.99,
@@ -238,7 +238,7 @@
     ]
   },
   "A Little to the Left": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "Fanatical",
       "price": 5.54,
@@ -273,7 +273,7 @@
     ]
   },
   "Core Keeper": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "Fanatical",
       "price": 8.79,
@@ -320,7 +320,7 @@
     ]
   },
   "Town to City": {
-    "updated": "2026-11-29T15:36:47.106Z",
+    "updated": "2026-11-30T19:18:46.966Z",
     "best": {
       "shop": "Fanatical",
       "price": 23.99,
