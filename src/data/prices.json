@@ -1,6 +1,6 @@
 {
   "Coral Island": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "Steam",
       "price": 29.99,
@@ -29,7 +29,7 @@
     ]
   },
   "Disney Dreamlight Valley": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "Fanatical",
       "price": 39.99,
@@ -70,7 +70,7 @@
     ]
   },
   "Wylde Flowers": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "Microsoft Store",
       "price": 24.99,
@@ -93,7 +93,7 @@
     ]
   },
   "My Time at Sandrock": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "Steam",
       "price": 11.99,
@@ -140,7 +140,7 @@
     ]
   },
   "Fields of Mistria": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "Steam",
       "price": 13.99,
@@ -157,7 +157,7 @@
     ]
   },
   "Spiritfarer": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "Microsoft Store",
       "price": 29.99,
@@ -204,7 +204,7 @@
     ]
   },
   "Hello Kitty Island Adventure": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "Steam",
       "price": 39.99,
@@ -221,7 +221,7 @@
     ]
   },
   "Tiny Glade": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "Steam",
       "price": 14.99,
@@ -238,25 +238,25 @@
     ]
   },
   "A Little to the Left": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
-      "shop": "Fanatical",
-      "price": 13.49,
-      "cut": 10,
-      "url": "https://itad.link/018d9386-2045-71eb-9409-44e92d6396e7/?app=iwfroo"
+      "shop": "Steam",
+      "price": 5.99,
+      "cut": 60,
+      "url": "https://itad.link/018d9386-2045-71eb-9409-44e9304ffe23/?app=iwfroo"
     },
     "offers": [
+      {
+        "shop": "Steam",
+        "price": 5.99,
+        "cut": 60,
+        "url": "https://itad.link/018d9386-2045-71eb-9409-44e9304ffe23/?app=iwfroo"
+      },
       {
         "shop": "Fanatical",
         "price": 13.49,
         "cut": 10,
         "url": "https://itad.link/018d9386-2045-71eb-9409-44e92d6396e7/?app=iwfroo"
-      },
-      {
-        "shop": "Steam",
-        "price": 14.99,
-        "cut": 0,
-        "url": "https://itad.link/018d9386-2045-71eb-9409-44e9304ffe23/?app=iwfroo"
       },
       {
         "shop": "Microsoft Store",
@@ -273,7 +273,7 @@
     ]
   },
   "Core Keeper": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "GOG",
       "price": 11.99,
@@ -320,7 +320,7 @@
     ]
   },
   "Town to City": {
-    "updated": "2026-12-08T18:33:22.374Z",
+    "updated": "2026-12-09T21:07:22.406Z",
     "best": {
       "shop": "Fanatical",
       "price": 23.99,
