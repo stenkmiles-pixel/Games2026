@@ -1,6 +1,6 @@
 {
   "Coral Island": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
       "shop": "Steam",
       "price": 29.99,
@@ -29,7 +29,7 @@
     ]
   },
   "Disney Dreamlight Valley": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
       "shop": "Fanatical",
       "price": 39.99,
@@ -70,7 +70,7 @@
     ]
   },
   "Wylde Flowers": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
       "shop": "Microsoft Store",
       "price": 24.99,
@@ -93,7 +93,7 @@
     ]
   },
   "My Time at Sandrock": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
       "shop": "Steam",
       "price": 11.99,
@@ -140,7 +140,7 @@
     ]
   },
   "Fields of Mistria": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
       "shop": "Steam",
       "price": 13.99,
@@ -157,25 +157,31 @@
     ]
   },
   "Spiritfarer": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
-      "shop": "Microsoft Store",
-      "price": 29.99,
-      "cut": 0,
-      "url": "https://itad.link/018d9386-cfed-709f-b218-dbda6a15c320/?app=iwfroo"
+      "shop": "Epic Game Store",
+      "price": 4.49,
+      "cut": 85,
+      "url": "https://itad.link/018d959f-13fb-7070-8be4-03921e7b0a75/?app=iwfroo"
     },
     "offers": [
+      {
+        "shop": "Epic Game Store",
+        "price": 4.49,
+        "cut": 85,
+        "url": "https://itad.link/018d959f-13fb-7070-8be4-03921e7b0a75/?app=iwfroo"
+      },
+      {
+        "shop": "Humble Store",
+        "price": 4.5,
+        "cut": 85,
+        "url": "https://itad.link/018d9386-cfed-709f-b218-dbda6a6795fc/?app=iwfroo"
+      },
       {
         "shop": "Microsoft Store",
         "price": 29.99,
         "cut": 0,
         "url": "https://itad.link/018d9386-cfed-709f-b218-dbda6a15c320/?app=iwfroo"
-      },
-      {
-        "shop": "Epic Game Store",
-        "price": 29.99,
-        "cut": 0,
-        "url": "https://itad.link/018d959f-13fb-7070-8be4-03921e7b0a75/?app=iwfroo"
       },
       {
         "shop": "Steam",
@@ -194,17 +200,11 @@
         "price": 29.99,
         "cut": 0,
         "url": "https://itad.link/018d9386-cfed-709f-b218-dbda70a4341e/?app=iwfroo"
-      },
-      {
-        "shop": "Humble Store",
-        "price": 29.99,
-        "cut": 0,
-        "url": "https://itad.link/018d9386-cfed-709f-b218-dbda6a6795fc/?app=iwfroo"
       }
     ]
   },
   "Hello Kitty Island Adventure": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
       "shop": "Steam",
       "price": 39.99,
@@ -221,7 +221,7 @@
     ]
   },
   "Tiny Glade": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
       "shop": "Steam",
       "price": 14.99,
@@ -238,7 +238,7 @@
     ]
   },
   "A Little to the Left": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
       "shop": "Steam",
       "price": 5.99,
@@ -253,6 +253,12 @@
         "url": "https://itad.link/018d9386-2045-71eb-9409-44e9304ffe23/?app=iwfroo"
       },
       {
+        "shop": "Humble Store",
+        "price": 6,
+        "cut": 60,
+        "url": "https://itad.link/018d9386-2045-71eb-9409-44e936716256/?app=iwfroo"
+      },
+      {
         "shop": "Fanatical",
         "price": 13.49,
         "cut": 10,
@@ -263,24 +269,24 @@
         "price": 14.99,
         "cut": 0,
         "url": "https://itad.link/018dad9a-fa61-727c-9f49-341c1d880118/?app=iwfroo"
-      },
-      {
-        "shop": "Humble Store",
-        "price": 14.99,
-        "cut": 0,
-        "url": "https://itad.link/018d9386-2045-71eb-9409-44e936716256/?app=iwfroo"
       }
     ]
   },
   "Core Keeper": {
-    "updated": "2026-12-09T21:07:22.406Z",
+    "updated": "2026-12-10T22:51:31.742Z",
     "best": {
-      "shop": "GOG",
-      "price": 11.99,
-      "cut": 40,
-      "url": "https://itad.link/01919310-59e0-728a-9974-8d982dc8d782/?app=iwfroo"
+      "shop": "Fanatical",
+      "price": 9.29,
+      "cut": 54,
+      "url": "https://itad.link/018d9386-425a-71b0-833e-c434694ecc80/?app=iwfroo"
     },
     "offers": [
+      {
+        "shop": "Fanatical",
+        "price": 9.29,
+        "cut": 54,
+        "url": "https://itad.link/018d9386-425a-71b0-833e-c434694ecc80/?app=iwfroo"
+      },
       {
         "shop": "GOG",
         "price": 11.99,
@@ -288,21 +294,9 @@
         "url": "https://itad.link/01919310-59e0-728a-9974-8d982dc8d782/?app=iwfroo"
       },
       {
-        "shop": "Steam",
+        "shop": "Epic Game Store",
         "price": 11.99,
         "cut": 40,
-        "url": "https://itad.link/018d9386-425a-71b0-833e-c43463fc46e4/?app=iwfroo"
-      },
-      {
-        "shop": "Fanatical",
-        "price": 14.99,
-        "cut": 25,
-        "url": "https://itad.link/018d9386-425a-71b0-833e-c434694ecc80/?app=iwfroo"
-      },
-      {
-        "shop": "Epic Game Store",
-        "price": 19.99,
-        "cut": 0,
         "url": "https://itad.link/0191936c-e39a-7382-aee6-6d23bf99c527/?app=iwfroo"
       },
       {
@@ -316,6 +310,12 @@
         "price": 19.99,
         "cut": 0,
         "url": "https://itad.link/018d9386-425b-703f-89dd-4375922f5b9e/?app=iwfroo"
+      },
+      {
+        "shop": "GreenManGaming",
+        "price": 19.99,
+        "cut": 0,
+        "url": "https://itad.link/018d9386-425a-71b0-833e-c4346aab2ae3/?app=iwfroo"
       }
     ]
   },
