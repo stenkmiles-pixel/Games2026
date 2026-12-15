@@ -1,6 +1,6 @@
 # Topic Radar
 
-_Auto-generated 2026-12-07T20:17:59.364Z. Signals + AI suggestions to help pick what to write next._
+_Auto-generated 2026-12-15T02:55:43.711Z. Signals + AI suggestions to help pick what to write next._
 _Review, fact-check, and never auto-publish — this is an assistant, not an autopilot._
 
 ## Part B — AI topic suggestions
@@ -23,39 +23,39 @@ HTTP 404 (model "gemini-2.0-flash"): {
 
 ### Steam · newest cozy releases
 
-- [Idle Puzzler](https://store.steampowered.com/app/5540170/Idle_Puzzler/)
-- [Sort The Mons](https://store.steampowered.com/app/5008360/Sort_The_Mons/)
-- [Alt Video - Personal Retro Video Store](https://store.steampowered.com/app/5376840/Alt_Video_Personal_Retro_Video_Store/)
-- [A Very Tidy Christmas](https://store.steampowered.com/app/5556650/A_Very_Tidy_Christmas/)
-- [Alchemist's Codex](https://store.steampowered.com/app/5593910/Alchemists_Codex/)
-- [Too Many Roaches](https://store.steampowered.com/app/5504380/Too_Many_Roaches/)
-- [Tiny Standup](https://store.steampowered.com/app/5481150/Tiny_Standup/)
-- [Solitaire & Cheats](https://store.steampowered.com/app/5146440/Solitaire_Cheats/)
-- [PATIENCE IS A VIRTUE](https://store.steampowered.com/app/4656880/PATIENCE_IS_A_VIRTUE/)
-- [The Christmas Shift](https://store.steampowered.com/app/4911150/The_Christmas_Shift/)
-- [Wobblebound](https://store.steampowered.com/app/5256860/Wobblebound/)
-- [Christmas Wonderland 8](https://store.steampowered.com/app/4933910/Christmas_Wonderland_8/)
-- [Tiny Timber](https://store.steampowered.com/app/5469450/Tiny_Timber/)
-- [Bee Space](https://store.steampowered.com/app/3462780/Bee_Space/)
-- [Muri: Wildwoods](https://store.steampowered.com/app/3284200/Muri_Wildwoods/)
+- [Faunaville](https://store.steampowered.com/app/5534600/Faunaville/)
+- [Jingle Boom](https://store.steampowered.com/app/5608190/Jingle_Boom/)
+- [Ducknami](https://store.steampowered.com/app/5638480/Ducknami/)
+- [Dungeon Dealer](https://store.steampowered.com/app/5557730/Dungeon_Dealer/)
+- [Tidy Gingerbread Shop](https://store.steampowered.com/app/5640270/Tidy_Gingerbread_Shop/)
+- [Mingle](https://store.steampowered.com/app/3782840/Mingle/)
+- [Frogtory](https://store.steampowered.com/app/5639000/Frogtory/)
+- [Just Fly](https://store.steampowered.com/app/5145720/Just_Fly/)
+- [Bricks in Place: Tidy Up the Manor!](https://store.steampowered.com/app/5593890/Bricks_in_Place_Tidy_Up_the_Manor/)
+- [Froggy Tidy Up](https://store.steampowered.com/app/5630870/Froggy_Tidy_Up/)
+- [plynth](https://store.steampowered.com/app/4965110/plynth/)
+- [Fih🥀🥀](https://store.steampowered.com/app/5303380/Fih/)
+- [Grand Opening: The Apothecary](https://store.steampowered.com/app/4989570/Grand_Opening_The_Apothecary/)
+- [Innkeeping](https://store.steampowered.com/app/5085730/Innkeeping/)
+- [Warelings](https://store.steampowered.com/app/5581890/Warelings/)
 
 ### Steam · top-selling cozy games
 
 - [Dressmaker](https://store.steampowered.com/app/4019220/Dressmaker/)
-- [Quadrillion Carrots](https://store.steampowered.com/app/5152560/Quadrillion_Carrots/)
 - [SHRED A BILLION](https://store.steampowered.com/app/5472080/SHRED_A_BILLION/)
-- [The Regreening](https://store.steampowered.com/app/3419080/The_Regreening/)
-- [Hello Kitty Island Adventure](https://store.steampowered.com/app/2495100/Hello_Kitty_Island_Adventure/)
-- [Muri: Wildwoods](https://store.steampowered.com/app/3284200/Muri_Wildwoods/)
-- [Tiny Bookshop](https://store.steampowered.com/app/2133760/Tiny_Bookshop/)
-- [Alt Video - Personal Retro Video Store](https://store.steampowered.com/app/5376840/Alt_Video_Personal_Retro_Video_Store/)
-- [Brick by Brick: Tidy Up the Small Town!](https://store.steampowered.com/app/5228920/Brick_by_Brick_Tidy_Up_the_Small_Town/)
-- [Fantasy Blacksmith Simulator](https://store.steampowered.com/app/4461460/Fantasy_Blacksmith_Simulator/)
+- [Quadrillion Carrots](https://store.steampowered.com/app/5152560/Quadrillion_Carrots/)
+- [Drink the Ocean](https://store.steampowered.com/app/3498670/Drink_the_Ocean/)
+- [Palia](https://store.steampowered.com/app/2707930/Palia/)
+- [House Flipper](https://store.steampowered.com/app/613100/House_Flipper/)
 - [Grounded 2](https://store.steampowered.com/app/2661300/Grounded_2/)
-- [Can 'Em All](https://store.steampowered.com/app/5133900/Can_Em_All/)
+- [Million Layer Gift Simulator](https://store.steampowered.com/app/5598710/Million_Layer_Gift_Simulator/)
 - [ReStory: Chill Electronics Repairs](https://store.steampowered.com/app/3812600/ReStory_Chill_Electronics_Repairs/)
-- [Ski-E-O! Ski Resort Tycoon](https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/)
 - [GIRLS' FRONTLINE 2: EXILIUM](https://store.steampowered.com/app/3347400/GIRLS_FRONTLINE_2_EXILIUM/)
+- [Carpet Daddy](https://store.steampowered.com/app/5076320/Carpet_Daddy/)
+- [Ski-E-O! Ski Resort Tycoon](https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/)
+- [Dice Hoarder](https://store.steampowered.com/app/3687090/Dice_Hoarder/)
+- [House Flipper Remastered Collection](https://store.steampowered.com/app/3710840/House_Flipper_Remastered_Collection/)
+- [Brick by Brick: Tidy Up the Small Town!](https://store.steampowered.com/app/5228920/Brick_by_Brick_Tidy_Up_the_Small_Town/)
 
 ### Hacker News buzz
 
