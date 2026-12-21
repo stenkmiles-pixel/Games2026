@@ -1,6 +1,6 @@
 # Topic Radar
 
-_Auto-generated 2026-12-15T02:55:43.711Z. Signals + AI suggestions to help pick what to write next._
+_Auto-generated 2026-12-21T16:23:26.359Z. Signals + AI suggestions to help pick what to write next._
 _Review, fact-check, and never auto-publish — this is an assistant, not an autopilot._
 
 ## Part B — AI topic suggestions
@@ -23,39 +23,39 @@ HTTP 404 (model "gemini-2.0-flash"): {
 
 ### Steam · newest cozy releases
 
-- [Faunaville](https://store.steampowered.com/app/5534600/Faunaville/)
-- [Jingle Boom](https://store.steampowered.com/app/5608190/Jingle_Boom/)
-- [Ducknami](https://store.steampowered.com/app/5638480/Ducknami/)
-- [Dungeon Dealer](https://store.steampowered.com/app/5557730/Dungeon_Dealer/)
-- [Tidy Gingerbread Shop](https://store.steampowered.com/app/5640270/Tidy_Gingerbread_Shop/)
-- [Mingle](https://store.steampowered.com/app/3782840/Mingle/)
-- [Frogtory](https://store.steampowered.com/app/5639000/Frogtory/)
-- [Just Fly](https://store.steampowered.com/app/5145720/Just_Fly/)
-- [Bricks in Place: Tidy Up the Manor!](https://store.steampowered.com/app/5593890/Bricks_in_Place_Tidy_Up_the_Manor/)
-- [Froggy Tidy Up](https://store.steampowered.com/app/5630870/Froggy_Tidy_Up/)
-- [plynth](https://store.steampowered.com/app/4965110/plynth/)
-- [Fih🥀🥀](https://store.steampowered.com/app/5303380/Fih/)
-- [Grand Opening: The Apothecary](https://store.steampowered.com/app/4989570/Grand_Opening_The_Apothecary/)
-- [Innkeeping](https://store.steampowered.com/app/5085730/Innkeeping/)
-- [Warelings](https://store.steampowered.com/app/5581890/Warelings/)
+- [Aveos](https://store.steampowered.com/app/5122240/Aveos/)
+- [Fuwamee: Sheep's New Year!](https://store.steampowered.com/app/5566670/Fuwamee_Sheeps_New_Year/)
+- [Cat's Endless Stroll](https://store.steampowered.com/app/5417450/Cats_Endless_Stroll/)
+- [Leaf Sorter Revolution](https://store.steampowered.com/app/5497210/Leaf_Sorter_Revolution/)
+- [Gluto](https://store.steampowered.com/app/5426910/Gluto/)
+- [Potato Poker](https://store.steampowered.com/app/5503910/Potato_Poker/)
+- [Hearth Rail](https://store.steampowered.com/app/5572590/Hearth_Rail/)
+- [101 Dogs Hidden in Mumbai](https://store.steampowered.com/app/5687590/101_Dogs_Hidden_in_Mumbai/)
+- [Anef Liffa : Tree of Hope](https://store.steampowered.com/app/5494590/Anef_Liffa_Tree_of_Hope/)
+- [Peel These Walls](https://store.steampowered.com/app/5794720/Peel_These_Walls/)
+- [嗷呜敲敲手账/AOWOO: Key Garden](https://store.steampowered.com/app/5283470/嗷呜敲敲手账AOWOO_Key_Garden/)
+- [Salva's Ludo](https://store.steampowered.com/app/5614840/Salvas_Ludo/)
+- [Snowman Left Behind](https://store.steampowered.com/app/5613240/Snowman_Left_Behind/)
+- [Aubelys](https://store.steampowered.com/app/5182390/Aubelys/)
+- [Christmas Tree Simulator](https://store.steampowered.com/app/5141830/Christmas_Tree_Simulator/)
 
 ### Steam · top-selling cozy games
 
 - [Dressmaker](https://store.steampowered.com/app/4019220/Dressmaker/)
-- [SHRED A BILLION](https://store.steampowered.com/app/5472080/SHRED_A_BILLION/)
-- [Quadrillion Carrots](https://store.steampowered.com/app/5152560/Quadrillion_Carrots/)
-- [Drink the Ocean](https://store.steampowered.com/app/3498670/Drink_the_Ocean/)
-- [Palia](https://store.steampowered.com/app/2707930/Palia/)
-- [House Flipper](https://store.steampowered.com/app/613100/House_Flipper/)
-- [Grounded 2](https://store.steampowered.com/app/2661300/Grounded_2/)
-- [Million Layer Gift Simulator](https://store.steampowered.com/app/5598710/Million_Layer_Gift_Simulator/)
+- [TROLLHEIM: GNOMES](https://store.steampowered.com/app/4139890/TROLLHEIM_GNOMES/)
 - [ReStory: Chill Electronics Repairs](https://store.steampowered.com/app/3812600/ReStory_Chill_Electronics_Repairs/)
-- [GIRLS' FRONTLINE 2: EXILIUM](https://store.steampowered.com/app/3347400/GIRLS_FRONTLINE_2_EXILIUM/)
-- [Carpet Daddy](https://store.steampowered.com/app/5076320/Carpet_Daddy/)
-- [Ski-E-O! Ski Resort Tycoon](https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/)
-- [Dice Hoarder](https://store.steampowered.com/app/3687090/Dice_Hoarder/)
-- [House Flipper Remastered Collection](https://store.steampowered.com/app/3710840/House_Flipper_Remastered_Collection/)
+- [Grounded 2](https://store.steampowered.com/app/2661300/Grounded_2/)
 - [Brick by Brick: Tidy Up the Small Town!](https://store.steampowered.com/app/5228920/Brick_by_Brick_Tidy_Up_the_Small_Town/)
+- [Sandcastle](https://store.steampowered.com/app/3216520/Sandcastle/)
+- [Paralives](https://store.steampowered.com/app/1118520/Paralives/)
+- [Hello Kitty Island Adventure](https://store.steampowered.com/app/2495100/Hello_Kitty_Island_Adventure/)
+- [Dice Hoarder](https://store.steampowered.com/app/3687090/Dice_Hoarder/)
+- [SHRED A BILLION](https://store.steampowered.com/app/5472080/SHRED_A_BILLION/)
+- [REKA](https://store.steampowered.com/app/1737870/REKA/)
+- [Ski-E-O! Ski Resort Tycoon](https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/)
+- [Palia](https://store.steampowered.com/app/2707930/Palia/)
+- [Lightyear Frontier](https://store.steampowered.com/app/1677110/Lightyear_Frontier/)
+- [Cozy Game Restoration](https://store.steampowered.com/app/3581230/Cozy_Game_Restoration/)
 
 ### Hacker News buzz
 
@@ -64,7 +64,7 @@ HTTP 404 (model "gemini-2.0-flash"): {
 - [Cozy video games can be an antidote to stress and anxiety](https://www.reuters.com/graphics/VIDEO-GAMES/MENTAL-HEALTH/akpeewkqgpr/) — 54 pts
 - [Cozy games: good for mental health](https://www.reuters.com/graphics/VIDEO-GAMES/MENTAL-HEALTH/akpeewkqgpr/) — 4 pts
 - [A cozy golf game you can play on your Steam Deck in front of the TV](https://store.steampowered.com/app/2541820/Possibly_Endless_Golf/) — 3 pts
-- [Tiny Glade Developers Discuss Bevy, Proceduralism, Publishers and Cozy Games](https://80.lv/articles/exclusive-tiny-glade-developers-discuss-bevy-proceduralism-publishers-cozy-games/) — 2 pts
+- [Show HN: A cozy game where you write books by finding rare words](https://spellion.org/) — 2 pts
 - [The Anthropology of Farming Simulator](https://www.sapiens.org/archaeology/farming-simulator-anthropology/) — 74 pts
 - [Show HN: UK Farming Simulator](https://butterbean.farm/) — 43 pts
 - [Competitive Virtual Farming Is a Thing ('Farming Simulator' Esports League)](https://motherboard.vice.com/en_us/article/gyapew/competitive-virtual-farming-is-a-thing-thanks-to-farming-simulator-esports-league) — 3 pts
