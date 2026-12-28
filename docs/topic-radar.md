@@ -1,6 +1,6 @@
 # Topic Radar
 
-_Auto-generated 2026-12-21T16:23:26.359Z. Signals + AI suggestions to help pick what to write next._
+_Auto-generated 2026-12-28T17:19:58.317Z. Signals + AI suggestions to help pick what to write next._
 _Review, fact-check, and never auto-publish — this is an assistant, not an autopilot._
 
 ## Part B — AI topic suggestions
@@ -23,39 +23,39 @@ HTTP 404 (model "gemini-2.0-flash"): {
 
 ### Steam · newest cozy releases
 
-- [Aveos](https://store.steampowered.com/app/5122240/Aveos/)
-- [Fuwamee: Sheep's New Year!](https://store.steampowered.com/app/5566670/Fuwamee_Sheeps_New_Year/)
-- [Cat's Endless Stroll](https://store.steampowered.com/app/5417450/Cats_Endless_Stroll/)
-- [Leaf Sorter Revolution](https://store.steampowered.com/app/5497210/Leaf_Sorter_Revolution/)
-- [Gluto](https://store.steampowered.com/app/5426910/Gluto/)
-- [Potato Poker](https://store.steampowered.com/app/5503910/Potato_Poker/)
-- [Hearth Rail](https://store.steampowered.com/app/5572590/Hearth_Rail/)
-- [101 Dogs Hidden in Mumbai](https://store.steampowered.com/app/5687590/101_Dogs_Hidden_in_Mumbai/)
-- [Anef Liffa : Tree of Hope](https://store.steampowered.com/app/5494590/Anef_Liffa_Tree_of_Hope/)
-- [Peel These Walls](https://store.steampowered.com/app/5794720/Peel_These_Walls/)
-- [嗷呜敲敲手账/AOWOO: Key Garden](https://store.steampowered.com/app/5283470/嗷呜敲敲手账AOWOO_Key_Garden/)
-- [Salva's Ludo](https://store.steampowered.com/app/5614840/Salvas_Ludo/)
-- [Snowman Left Behind](https://store.steampowered.com/app/5613240/Snowman_Left_Behind/)
-- [Aubelys](https://store.steampowered.com/app/5182390/Aubelys/)
-- [Christmas Tree Simulator](https://store.steampowered.com/app/5141830/Christmas_Tree_Simulator/)
+- [Web Buddy](https://store.steampowered.com/app/5662250/Web_Buddy/)
+- [PuzzleClicks](https://store.steampowered.com/app/5852820/PuzzleClicks/)
+- [Flood Control Protocol](https://store.steampowered.com/app/5629820/Flood_Control_Protocol/)
+- [Labyrinth of the Dragon](https://store.steampowered.com/app/5661220/Labyrinth_of_the_Dragon/)
+- [HolEvade](https://store.steampowered.com/app/5072220/HolEvade/)
+- [ClockRoom](https://store.steampowered.com/app/5771610/ClockRoom/)
+- [Do the Dishes - Tidy Up the Restaurant](https://store.steampowered.com/app/5787260/Do_the_Dishes_Tidy_Up_the_Restaurant/)
+- [Mars Base Alley](https://store.steampowered.com/app/4214200/Mars_Base_Alley/)
+- [RETROPULSE Lunar](https://store.steampowered.com/app/5837260/RETROPULSE_Lunar/)
+- [Little Gauge: Desktop Railway](https://store.steampowered.com/app/5738520/Little_Gauge_Desktop_Railway/)
+- [Dig Through a Mountain](https://store.steampowered.com/app/5672210/Dig_Through_a_Mountain/)
+- [Burn Rate](https://store.steampowered.com/app/5774210/Burn_Rate/)
+- [Bankside](https://store.steampowered.com/app/5539370/Bankside/)
+- [Quiet Stacks](https://store.steampowered.com/app/5568970/Quiet_Stacks/)
+- [Planetarium](https://store.steampowered.com/app/5790190/Planetarium/)
 
 ### Steam · top-selling cozy games
 
 - [Dressmaker](https://store.steampowered.com/app/4019220/Dressmaker/)
-- [TROLLHEIM: GNOMES](https://store.steampowered.com/app/4139890/TROLLHEIM_GNOMES/)
-- [ReStory: Chill Electronics Repairs](https://store.steampowered.com/app/3812600/ReStory_Chill_Electronics_Repairs/)
 - [Grounded 2](https://store.steampowered.com/app/2661300/Grounded_2/)
-- [Brick by Brick: Tidy Up the Small Town!](https://store.steampowered.com/app/5228920/Brick_by_Brick_Tidy_Up_the_Small_Town/)
-- [Sandcastle](https://store.steampowered.com/app/3216520/Sandcastle/)
-- [Paralives](https://store.steampowered.com/app/1118520/Paralives/)
+- [ReStory: Chill Electronics Repairs](https://store.steampowered.com/app/3812600/ReStory_Chill_Electronics_Repairs/)
 - [Hello Kitty Island Adventure](https://store.steampowered.com/app/2495100/Hello_Kitty_Island_Adventure/)
-- [Dice Hoarder](https://store.steampowered.com/app/3687090/Dice_Hoarder/)
-- [SHRED A BILLION](https://store.steampowered.com/app/5472080/SHRED_A_BILLION/)
-- [REKA](https://store.steampowered.com/app/1737870/REKA/)
+- [Brick by Brick: Tidy Up the Small Town!](https://store.steampowered.com/app/5228920/Brick_by_Brick_Tidy_Up_the_Small_Town/)
+- [Paralives](https://store.steampowered.com/app/1118520/Paralives/)
+- [Sandcastle](https://store.steampowered.com/app/3216520/Sandcastle/)
 - [Ski-E-O! Ski Resort Tycoon](https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/)
+- [GIRLS' FRONTLINE 2: EXILIUM](https://store.steampowered.com/app/3347400/GIRLS_FRONTLINE_2_EXILIUM/)
+- [TROLLHEIM: GNOMES](https://store.steampowered.com/app/4139890/TROLLHEIM_GNOMES/)
+- [SHRED A BILLION](https://store.steampowered.com/app/5472080/SHRED_A_BILLION/)
 - [Palia](https://store.steampowered.com/app/2707930/Palia/)
-- [Lightyear Frontier](https://store.steampowered.com/app/1677110/Lightyear_Frontier/)
-- [Cozy Game Restoration](https://store.steampowered.com/app/3581230/Cozy_Game_Restoration/)
+- [Tiny Bookshop](https://store.steampowered.com/app/2133760/Tiny_Bookshop/)
+- [NTE: Neverness to Everness](https://store.steampowered.com/app/4508340/NTE_Neverness_to_Everness/)
+- [Dice Hoarder](https://store.steampowered.com/app/3687090/Dice_Hoarder/)
 
 ### Hacker News buzz
 
